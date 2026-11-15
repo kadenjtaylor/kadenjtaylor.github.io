@@ -40,6 +40,7 @@ projects =
         , ExternalProject "Thinking About Software Clay" "pages/musings/Paper_Clay_Reality.excalidraw.svg" "pages/musings/software_doesnt_have_clay.html"
         , ExternalProject "Generating My Resume" "resources/logo_resumaker.png" "https://github.com/kadenjtaylor/resumaker"
         , ExternalProject "Word365" "resources/logo_word365.svg" "pages/word365"
+        , ExternalProject "Volleyball Rotation" "resources/logo_volleyball_rotation.svg" "pages/volleyball_rotation"
         ]
     , writeups = [ Projects.AbarthHatchbackSwitch.project ]
     }
